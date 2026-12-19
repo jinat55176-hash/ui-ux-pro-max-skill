@@ -1,0 +1,18 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.5",
+	"Category": "Games",
+	"Description": "SHADOW FRONT: FALLEN SIGNAL — original story-driven tactical FPS. Production scaffold (C++ core + Blueprint gameplay). The playable browser vertical slice in ../index.html is the mechanics prototype; this project has NOT been built in the authoring sandbox (no UE5 available there) and must be opened/generated in UE 5.5 on Windows first.",
+	"Modules": [
+		{
+			"Name": "ShadowFront",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	],
+	"Plugins": [
+		{ "Name": "EnhancedInput", "Enabled": true },
+		{ "Name": "AIModule", "Enabled": true },
+		{ "Name": "GameplayTags", "Enabled": true }
+	]
+}
